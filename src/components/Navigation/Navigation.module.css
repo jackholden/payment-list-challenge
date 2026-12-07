@@ -1,0 +1,58 @@
+.header {
+    background-color: var(--color-surface);
+    inset-block-start: 0;
+    isolation: isolate;
+    position: sticky;
+}
+
+.headerWrapper {
+    align-items: center;
+    display: flex;
+    min-block-size: var(--size-72);
+    padding-inline: clamp(var(--size-16), 2.5vw, var(--size-32));
+}
+
+.logoLink {
+    align-items: center;
+    border-radius: var(--size-6);
+    display: inline-flex;
+    flex-shrink: 0;
+}
+
+.logo {
+    block-size: auto;
+    display: block;
+    inline-size: var(--size-156);
+}
+
+.primaryNav {
+    align-items: stretch;
+    border-block: var(--size-1) solid var(--color-line);
+    display: flex;
+    gap: var(--size-18);
+    min-block-size: var(--size-52);
+    padding-inline: clamp(var(--size-16), 2.5vw, var(--size-32));
+}
+
+.navLink {
+    align-items: center;
+    color: var(--color-foreground);
+    display: inline-flex;
+    font-size: var(--size-15);
+    font-weight: 600;
+    position: relative;
+    text-decoration: none;
+    transition: color 160ms ease;
+
+    &:hover {
+        color: var(--color-action);
+    }
+
+    &[aria-current="page"]::after {
+        background: var(--color-action);
+        block-size: var(--size-3);
+        content: "";
+        inset: auto 0 0 0;
+        position: absolute;
+    }
+}

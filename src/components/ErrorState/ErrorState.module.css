@@ -1,0 +1,31 @@
+.state {
+    align-content: center;
+    block-size: var(--size-320);
+    display: grid;
+    justify-items: center;
+    text-align: center;
+}
+
+.icon {
+    block-size: var(--size-40);
+    color: var(--color-foreground);
+    inline-size: var(--size-40);
+    margin-block-end: var(--size-16);
+}
+
+.title {
+    color: var(--color-foreground);
+    font-size: var(--size-18);
+    font-weight: 600;
+    margin-block-end: var(--size-8);
+}
+
+.message {
+    color: var(--color-foreground-muted);
+    font-size: var(--size-15);
+    max-inline-size: 28rem;
+}
+
+.retry {
+    margin-block-start: var(--size-16);
+}

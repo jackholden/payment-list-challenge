@@ -1,0 +1,68 @@
+.scroll {
+    background: var(--color-surface);
+    border: var(--size-1) solid var(--color-line);
+    border-radius: var(--size-12);
+    overflow-x: auto;
+    overflow-inline: auto;
+}
+
+.table {
+    border-collapse: collapse;
+    font-size: var(--size-14);
+    inline-size: 100%;
+
+    tbody {
+        transition: opacity 160ms ease;
+
+        [data-refreshing] & {
+            opacity: 0.6;
+        }
+    }
+}
+
+.headerCell,
+.cell {
+    text-align: start;
+    white-space: nowrap;
+}
+
+.headerCell {
+    border-block-end: var(--size-1) solid var(--color-line);
+    color: var(--color-checkout-neutral-800);
+    font-weight: 600;
+    padding-block: var(--size-12);
+    padding-inline: var(--size-16);
+
+    &:first-child {
+        border-start-start-radius: var(--size-6);
+    }
+
+    &:last-child {
+        border-start-end-radius: var(--size-6);
+    }
+}
+
+.bodyRow {
+    transition: background-color 160ms ease;
+
+    &:hover {
+        background: var(--color-checkout-neutral-200);
+    }
+}
+
+.bodyRow + .bodyRow .cell {
+    border-block-start: var(--size-1) solid var(--color-line);
+}
+
+.cell {
+    color: var(--color-foreground-muted);
+    padding-block: var(--size-24);
+    padding-inline: var(--size-16);
+}
+
+.stateCell,
+.emptyCell {
+    color: var(--color-foreground-muted);
+    padding: var(--size-24);
+    text-align: center;
+}

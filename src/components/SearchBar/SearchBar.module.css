@@ -1,0 +1,37 @@
+.bar {
+    align-items: stretch;
+    display: flex;
+    gap: var(--size-8);
+    max-inline-size: var(--size-640);
+
+    .input {
+        background-color: var(--color-surface);
+        block-size: var(--size-50);
+        border: var(--size-1) solid var(--color-line);
+        border-radius: var(--size-6);
+        flex: 1;
+        inline-size: auto;
+        min-inline-size: 0;
+        outline: none;
+        padding: var(--size-8) var(--size-16);
+        transition: border-color 160ms ease;
+
+        &:hover {
+            border-color: var(--color-checkout-neutral-400);
+        }
+
+        &:focus {
+            border-color: var(--color-checkout-neutral-800);
+            box-shadow: 0 0 0 var(--size-3) color-mix(in srgb, var(--color-action) 40%, transparent);
+        }
+    }
+}
+
+.icon {
+    block-size: var(--size-18);
+    inline-size: var(--size-18);
+}
+
+.currencySelect {
+    min-inline-size: var(--size-120);
+}

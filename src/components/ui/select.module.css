@@ -1,0 +1,81 @@
+.select {
+    background-color: var(--color-surface);
+    block-size: var(--size-50);
+    border-radius: var(--size-6);
+    border: var(--size-1) solid var(--color-line);
+    color: var(--color-foreground);
+    cursor: pointer;
+    font-size: var(--size-14);
+    font-weight: 600;
+    inline-size: max-content;
+    max-inline-size: 100%;
+    outline: none;
+    padding: var(--size-8) var(--size-16);
+    transition: border-color 160ms ease;
+
+    &:hover {
+        border-color: var(--color-checkout-neutral-400);
+    }
+
+    &:focus {
+        border-color: var(--color-checkout-neutral-800);
+        box-shadow: 0 0 0 var(--size-3)
+            color-mix(in srgb, var(--color-action) 40%, transparent);
+    }
+}
+
+@supports (appearance: base-select) {
+    .select,
+    .select::picker(select) {
+        appearance: base-select;
+    }
+
+    .select {
+        align-items: center;
+        display: inline-flex;
+    }
+
+    .select::picker-icon {
+        block-size: var(--size-16);
+        color: var(--color-foreground-muted);
+        content: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235a5a5a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 15 5 5 5-5'/%3E%3Cpath d='m7 9 5-5 5 5'/%3E%3C/svg%3E");
+        inline-size: var(--size-16);
+    }
+
+    .select::picker(select) {
+        background: var(--color-surface);
+        border-radius: var(--size-10);
+        border: var(--size-1) solid var(--color-line);
+        box-shadow: var(--shadow-navigation);
+        margin-block: var(--size-6);
+        padding: var(--size-6);
+    }
+
+    .select:open::picker(select) {
+        display: grid;
+        gap: var(--size-4);
+    }
+
+    .select option {
+        border-radius: var(--size-6);
+        color: var(--color-foreground);
+        cursor: pointer;
+        font-size: var(--size-14);
+        font-weight: 500;
+        padding: var(--size-8) var(--size-10);
+    }
+
+    .select option:hover,
+    .select option:focus-visible {
+        background: var(--color-brand-soft);
+    }
+
+    .select option:checked {
+        background: var(--color-control-selected);
+        font-weight: 600;
+    }
+
+    .select option::checkmark {
+        color: var(--color-action);
+    }
+}

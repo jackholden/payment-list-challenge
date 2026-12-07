@@ -1,0 +1,12 @@
+.container {
+    inline-size: 100%;
+    max-inline-size: var(--size-1920);
+    padding-block: var(--size-24);
+    padding-inline: calc(var(--size-16) + progress(100cqi, 40rem, 80rem) * (var(--size-32) - var(--size-16)));
+}
+
+.title {
+    font-size: var(--size-24);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}

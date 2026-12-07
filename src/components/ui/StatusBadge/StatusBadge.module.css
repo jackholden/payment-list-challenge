@@ -1,0 +1,31 @@
+.badge {
+    align-items: center;
+    background-color: var(--color-checkout-neutral-200);
+    border-radius: var(--size-6);
+    color: var(--color-checkout-neutral-700);
+    display: inline-flex;
+    font-size: var(--size-12);
+    font-weight: 600;
+    padding: var(--size-4) var(--size-12);
+    text-transform: capitalize;
+}
+
+.badge[data-status="failed"] {
+    background-color: var(--color-error-bg);
+    color: var(--color-error-text);
+}
+
+.badge[data-status="refunded"] {
+    background-color: var(--color-info-bg);
+    color: var(--color-info-text);
+}
+
+.badge[data-status="completed"] {
+    background-color: var(--color-success-bg);
+    color: var(--color-success-text);
+}
+
+.badge[data-status="pending"] {
+    background-color: var(--color-warning-bg);
+    color: var(--color-warning-text);
+}

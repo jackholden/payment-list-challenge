@@ -1,0 +1,10 @@
+.shell {
+    display: flex;
+    flex-direction: column;
+    min-block-size: 100dvh;
+}
+
+.main {
+    container-type: inline-size;
+    flex: 1;
+}
